@@ -136,7 +136,7 @@ export function VisualFilters({
                   <span>{tr(label)}</span>
                   <NumberInput
                     step={step}
-                    aria-label={`${tr(group.label)} · ${tr(label)}`}
+                    aria-label={`${tr(group.label)}, ${tr(label)}`}
                     value={typeof value[key] === "number" ? (value[key] as number) : fallback}
                     onCommit={(next) => onChange({ ...value, [key]: next })}
                   />
